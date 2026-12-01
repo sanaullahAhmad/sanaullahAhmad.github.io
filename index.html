@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanaullah Ahmad – Senior Magento 2 &amp; PHP Developer</title>
+<meta name="description" content="Sanaullah Ahmad – Senior Magento 2, PHP and Laravel developer with 15 years of experience building e-commerce stores for clients in Saudi Arabia, Australia, the UK and Europe.">
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --line:#262b35; --text:#e7e9ee; --muted:#9aa3b2;
+    --accent:#f26322; --accent2:#ff8a50;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  nav .brand{font-weight:700;text-decoration:none}
+  nav .brand span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none}
+  nav ul a{text-decoration:none;color:var(--muted);font-size:.93rem}
+  nav ul a:hover{color:var(--text)}
+  header{padding:96px 0 72px}
+  .eyebrow{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem}
+  h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;margin:14px 0 18px}
+  .lead{color:var(--muted);font-size:1.12rem;max-width:680px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{background:var(--accent2)}
+  .btn:hover{border-color:var(--muted)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .stat b{display:block;font-size:1.8rem;color:var(--accent)}
+  .stat span{color:var(--muted);font-size:.9rem}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.7rem;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:32px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .skill{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .skill h3{font-size:1rem;margin-bottom:10px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.8rem;padding:3px 10px;border-radius:999px;background:#202530;color:#cfd5df;border:1px solid var(--line)}
+  .timeline{position:relative;padding-left:26px}
+  .timeline:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .job{position:relative;margin-bottom:28px}
+  .job:before{content:"";position:absolute;left:-26px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+  .job h3{font-size:1.08rem}
+  .job .meta{color:var(--muted);font-size:.9rem;margin:2px 0 6px}
+  .job p{color:#c9ced8;font-size:.95rem}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+  .filters button{font:inherit;font-size:.88rem;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
+  .filters button.active,.filters button:hover{color:#fff;border-color:var(--accent);background:rgba(242,99,34,.15)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:#3a4150}
+  .card .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}
+  .card h3{font-size:1.02rem}
+  .card .where{font-size:.78rem;color:var(--muted);white-space:nowrap}
+  .card p{color:#c2c8d2;font-size:.92rem;flex:1;margin-bottom:12px}
+  .card .tags{margin-bottom:14px}
+  .card a.visit{font-size:.88rem;color:var(--accent);text-decoration:none;font-weight:600}
+  .card a.visit:hover{text-decoration:underline}
+  .hidden{display:none}
+  .edu{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .contact{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+  .contact a{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;text-decoration:none;display:block}
+  .contact a:hover{border-color:var(--accent)}
+  .contact small{display:block;color:var(--muted);font-size:.8rem;margin-bottom:4px}
+  footer{padding:32px 0;color:var(--muted);font-size:.85rem;text-align:center;border-top:1px solid var(--line)}
+  @media(max-width:760px){
+    nav ul{display:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .edu{grid-template-columns:1fr}
+    header{padding:64px 0 48px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Sanaullah<span>.</span></a>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <div class="eyebrow">Senior Magento 2 &amp; PHP Developer · Rawalpindi, Pakistan</div>
+    <h1>Hi, I'm Sanaullah Ahmad.<br>I build e-commerce stores that sell.</h1>
+    <p class="lead">15 years building Magento 1 and Magento 2 stores, Laravel applications and APIs for clients in Saudi Arabia, Australia, the UK, Denmark, the Netherlands and Pakistan. Hyva theme, payment gateways, Algolia search and team leadership.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View projects</a>
+      <a class="btn" href="mailto:sanaullahAhmad@gmail.com">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/sanaullah-ahmad-608509222/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/sanaullahAhmad" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>15</b><span>years of experience</span></div>
+      <div class="stat"><b>40+</b><span>projects delivered</span></div>
+      <div class="stat"><b>15+</b><span>Magento stores</span></div>
+      <div class="stat"><b>6</b><span>countries served</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">The tools I use day to day.</p>
+    <div class="skills">
+      <div class="skill"><h3>E-commerce</h3><div class="tags"><span class="tag">Magento 2</span><span class="tag">Magento 1</span><span class="tag">Adobe Commerce</span><span class="tag">Hyva Theme</span><span class="tag">Porto Theme</span><span class="tag">Vue Storefront</span><span class="tag">Algolia</span><span class="tag">WooCommerce</span></div></div>
+      <div class="skill"><h3>Payment gateways</h3><div class="tags"><span class="tag">Stripe</span><span class="tag">PayPal</span><span class="tag">Afterpay</span><span class="tag">Braintree</span><span class="tag">Skrill</span></div></div>
+      <div class="skill"><h3>Back end</h3><div class="tags"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">Yii2</span><span class="tag">CodeIgniter</span><span class="tag">CakePHP</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span></div></div>
+      <div class="skill"><h3>Front end</h3><div class="tags"><span class="tag">Vue.js</span><span class="tag">Nuxt.js</span><span class="tag">React.js</span><span class="tag">AngularJS</span><span class="tag">Fabric.js</span><span class="tag">HTML</span><span class="tag">CSS</span></div></div>
+      <div class="skill"><h3>Data &amp; cloud</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Firebase</span><span class="tag">AWS</span><span class="tag">Jenkins</span><span class="tag">Git / GitHub</span></div></div>
+      <div class="skill"><h3>Ways of working</h3><div class="tags"><span class="tag">Agile Scrum</span><span class="tag">Jira</span><span class="tag">Team leadership</span><span class="tag">Code review</span><span class="tag">WordPress</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="sub">Seven companies since 2011, including three years leading teams.</p>
+    <div class="timeline">
+      <div class="job"><h3>Magento 2 Developer · Quaid Technologies</h3><div class="meta">Rawalpindi · March 2023 – Present</div><p>Developing and maintaining Magento 1 and Magento 2 stores, including Hyva theme builds, custom modules and integrations.</p></div>
+      <div class="job"><h3>Magento 2 Developer &amp; Team Lead · Dtech Systems</h3><div class="meta">Lahore · December 2021 – March 2023</div><p>Led a team delivering Magento 2 and Laravel projects using Agile Scrum and Jira.</p></div>
+      <div class="job"><h3>Magento 2 &amp; Laravel Developer, Team Lead · Mosh-Digital</h3><div class="meta">Islamabad · August 2018 – December 2021</div><p>Led development of Magento, WordPress, CodeIgniter and CakePHP projects for international clients.</p></div>
+      <div class="job"><h3>Senior PHP, Laravel &amp; Magento Developer · Discretelogix</h3><div class="meta">Islamabad · June 2016 – August 2018</div><p>Built Yii2, WordPress, Magento 1 and 2 projects, plus Node.js REST APIs and React.js apps.</p></div>
+      <div class="job"><h3>PHP Developer · Neo Global</h3><div class="meta">Rawalpindi · June 2014 – January 2016</div><p>Custom PHP applications and WordPress websites.</p></div>
+      <div class="job"><h3>PHP Developer · Binary Brains</h3><div class="meta">Islamabad · December 2011 – June 2014</div><p>Custom PHP applications and WordPress websites.</p></div>
+      <div class="job"><h3>PHP Developer · Solutionweavers</h3><div class="meta">Islamabad · June 2011 – December 2011</div><p>Custom PHP web applications.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Live sites I have worked on. Filter by technology.</p>
+    <div class="filters" id="filters">
+      <button class="active" data-f="all">All</button>
+      <button data-f="magento">Magento</button>
+      <button data-f="laravel">Laravel</button>
+      <button data-f="js">Vue / React / Node</button>
+      <button data-f="php">PHP / CodeIgniter / Yii2</button>
+      <button data-f="wp">WordPress</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="edu">
+      <div class="skill"><h3>BBIT (Hons) – Business &amp; Information Technology</h3><p style="color:var(--muted)">Kohat University of Science and Technology · 2004 – 2009</p></div>
+      <div class="skill"><h3>FSc – Pre-Medical, additional Mathematics</h3><p style="color:var(--muted)">Fazaia Inter College, Kohat · 2001 – 2003</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="sub">Open to Magento 2, Laravel and full-stack PHP roles, remote or on-site. Languages: English, Urdu, Pashto.</p>
+    <div class="contact">
+      <a href="mailto:sanaullahAhmad@gmail.com"><small>Email</small>sanaullahAhmad@gmail.com</a>
+      <a href="tel:+923329620292"><small>Phone / WhatsApp</small>+92 332 9620292</a>
+      <a href="https://www.linkedin.com/in/sanaullah-ahmad-608509222/" target="_blank" rel="noopener"><small>LinkedIn</small>sanaullah-ahmad</a>
+      <a href="https://github.com/sanaullahAhmad" target="_blank" rel="noopener"><small>GitHub</small>sanaullahAhmad</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> Sanaullah Ahmad · Magento 2 &amp; PHP Developer</footer>
+
+<script>
+const P = [
+  // Magento
+  ["Mestores","Saudi Arabia","Magento 2 store for a Saudi retailer.",["Magento 2"],"magento","https://www.mestores.com/ar-sa"],
+  ["SonyWorld","Saudi Arabia","Magento 2 store for a Saudi electronics retailer.",["Magento 2"],"magento","https://sonyworld.sa/en-sa/"],
+  ["La3eb","Saudi Arabia","Magento 2 store for a Saudi company.",["Magento 2"],"magento","https://la3eb.com/en-sa"],
+  ["Smartech Cables","","Magento 2 store built on the Hyva theme.",["Magento 2","Hyva"],"magento","https://www.smartechcables.com/"],
+  ["Catwalk","Australia","Magento 2 store for a multinational retailer.",["Magento 2"],"magento","https://www.catwalk.com.au/"],
+  ["Hair Body Skin","Australia","Magento 2 store for a multinational company.",["Magento 2"],"magento","https://www.hairbodyskin.com.au/"],
+  ["Tile Mountain","UK","Magento 2 store for a multinational company.",["Magento 2"],"magento","https://www.tilemountain.co.uk/"],
+  ["Mont 5","","Magento 2 store for a multinational company.",["Magento 2"],"magento","https://www.mont5.com/"],
+  ["Arberg Time","Denmark","Magento 1 and 2 stores across several brands: UR Specialist, Pulsar, Lorus.",["Magento 1","Magento 2"],"magento","https://www.arberg-time.dk/"],
+  ["aDogDream","Denmark","Magento store for pet products.",["Magento"],"magento","https://www.adogdream.dk/"],
+  ["Gaya Nutrition","","Magento store for nutrition products.",["Magento"],"magento","https://www.gaya-nutrition.com/"],
+  ["Clicky","Pakistan","Magento 2 store on the Porto theme.",["Magento 2","Porto"],"magento","https://www.clicky.pk/"],
+  ["Icon Bunny","","Magento 2 store for a multinational company.",["Magento 2"],"magento","https://www.iconbunny.com/sets/"],
+  // Laravel
+  ["Darussalam Store","","Laravel and Vue.js e-commerce site.",["Laravel","Vue.js"],"laravel","https://darussalamstore.com/en/"],
+  ["The Must Haves","Netherlands","Laravel and AngularJS e-commerce site.",["Laravel","AngularJS"],"laravel","https://www.themusthaves.nl/"],
+  ["Global Shopaholics","","Laravel shipment management website and internal portal.",["Laravel"],"laravel","https://globalshopaholics.com/"],
+  // JS
+  ["Moshaf Quran App","","Nuxt.js and Vue.js front end with a Laravel API.",["Nuxt.js","Vue.js","Laravel"],"js","http://moshaf.net/"],
+  ["Cuufy","","Node.js REST API (Express, MongoDB) for an iPhone app.",["Node.js","Express","MongoDB"],"js","https://cuufy.com/"],
+  ["NBA App","","React.js web app with Firebase: sign-in, videos, articles, news. Best in mobile view.",["React.js","Firebase"],"js","https://nba-full-ec8b8.firebaseapp.com/"],
+  ["Fancy Quiz App","","Vue.js quiz app hosted on AWS S3.",["Vue.js","AWS"],"js","http://vue-quiz-sanaullah.s3-website-ap-southeast-1.amazonaws.com/"],
+  ["Adopt Pets App","","Vue.js pet adoption app hosted on AWS S3.",["Vue.js","AWS"],"js","http://vue-adopt-pets-sanaullah.s3-website-ap-southeast-1.amazonaws.com/"],
+  ["Anime Junkies","","Video site like YouTube, built with CodeIgniter and AngularJS; FFmpeg for conversion and thumbnails.",["CodeIgniter","AngularJS","FFmpeg"],"js","https://github.com/sanaullahAhmad/anime_junkies"],
+  // PHP
+  ["IBCC Online Attestation","Pakistan","Online application system for a government body to attest student certificates.",["CodeIgniter"],"php","http://attest.ibcc.edu.pk/"],
+  ["Coinmama","","Bitcoin platform with front end and admin.",["CodeIgniter"],"php","https://www.coinmama.com/"],
+  ["Beyondphenom","","T-shirt customisation tool.",["CodeIgniter","Fabric.js"],"php","http://beyondphenom.com/"],
+  ["Electro Clinic","UK","Mobile phone repair site with admin panel.",["CodeIgniter"],"php","https://electroclinic.co.uk/"],
+  ["Smoky Mountain Harley-Davidson","USA","Motorcycle dealer site with front end and admin.",["PHP"],"php","http://www.smh-d.com/"],
+  ["ALS Malaysia","Malaysia","Residential management system for a housing society.",["CodeIgniter"],"php","https://myedenapp.com/"],
+  ["BuzzyBody","Malaysia","Management system for a salon chain.",["CodeIgniter"],"php","http://bizzybody.com.my/lms/"],
+  ["Pakistan Microbiological Association","Pakistan","Membership management software.",["CodeIgniter"],"php","http://mypmaonline.com/login"],
+  ["Banjaiga","Pakistan","Website built with Yii2.",["Yii2"],"php","http://banjaiga.com/"],
+  ["ReviewFox","Pakistan","Review website built with Yii2.",["Yii2"],"php","https://reviewfox.co/"],
+  // WordPress
+  ["AMA Excavation & Drainage","Australia","WordPress site.",["WordPress"],"wp","http://amaexcavationanddrainage.com/"],
+  ["Free Slots Canada","Canada","WordPress site.",["WordPress"],"wp","https://www.freeslotscanada.com/"],
+  ["National Air Technologies","Canada","WordPress site.",["WordPress"],"wp","https://natech.ca/"],
+  ["Optiva Signs","USA","WordPress site.",["WordPress"],"wp","https://www.optivasigns.com/"],
+  ["Roze Solutions","Pakistan","WordPress site.",["WordPress"],"wp","http://www.rozesolutions.com/"]
+];
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const grid = document.getElementById("grid");
+grid.innerHTML = P.map(([n,w,d,t,c,u]) => `
+  <div class="card" data-c="${c}">
+    <div class="top"><h3>${esc(n)}</h3>${w?`<span class="where">${esc(w)}</span>`:""}</div>
+    <p>${esc(d)}</p>
+    <div class="tags">${t.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>
+    <a class="visit" href="${esc(u)}" target="_blank" rel="noopener">Visit site →</a>
+  </div>`).join("");
+document.getElementById("filters").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("#filters button").forEach(x => x.classList.toggle("active", x === b));
+  const f = b.dataset.f;
+  grid.querySelectorAll(".card").forEach(card => card.classList.toggle("hidden", f !== "all" && card.dataset.c !== f));
+});
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
